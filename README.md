@@ -37,7 +37,7 @@ An interactive, menu-driven multi-sensor and actuator system built with an **Ard
 
 ## Wiring & Pinout
 
-![Wiring Diagram](./wiring-diagram.png)
+![Wiring Diagram](./wiring-diagram.jpeg)
 *(Tip: Upload your wiring diagram image to your repository and name it `wiring-diagram.png` so it displays here automatically.)*
 
 | Component | Component Pin | Arduino Nano Pin | Notes |
